@@ -2,8 +2,8 @@
 #
 # For more information about this list, see: https://pgl.yoyo.org/adservers/
 # ----
-# last updated:           Thu, 26 Nov 2026 22:00:47 GMT
-# entries:                3566
+# last updated:           Tue, 01 Dec 2026 20:12:13 GMT
+# entries:                3573
 # format:                 hosts (hosts -- in hosts file format)
 # credits:                Peter Lowe - pgl@yoyo.org - https://pgl.yoyo.org/ - https://twitter.com/pgl
 # this URL:               https://pgl.yoyo.org/adservers/serverlist.php?showintro=1&mimetype=plaintext
@@ -46,6 +46,7 @@
 127.0.0.1 7bpeople.com
 127.0.0.1 7cnq.net
 127.0.0.1 82o9v830.com
+127.0.0.1 914trk.com
 127.0.0.1 a-ads.com
 127.0.0.1 a.bestcontentfood.top
 127.0.0.1 a.mktw.net
@@ -836,7 +837,9 @@
 127.0.0.1 afraidlanguage.com
 127.0.0.1 agencysignals.com
 127.0.0.1 agkn.com
+127.0.0.1 agt.p.360.cn
 127.0.0.1 ah-ha.com
+127.0.0.1 ahacdn.me
 127.0.0.1 ahalogy.com
 127.0.0.1 aheadday.com
 127.0.0.1 aim4media.com
@@ -870,6 +873,7 @@
 127.0.0.1 analytics.algoepico.net
 127.0.0.1 analytics.bitrix.info
 127.0.0.1 analytics.cloudron.io
+127.0.0.1 analytics.csasecurityapp.com
 127.0.0.1 analytics.ext.go-tellm.com
 127.0.0.1 analytics.google.com
 127.0.0.1 analytics.htmedia.in
@@ -2861,6 +2865,7 @@
 127.0.0.1 searchmarketing.com
 127.0.0.1 searchramp.com
 127.0.0.1 secre.jp
+127.0.0.1 secretnot.com
 127.0.0.1 secretspiders.com
 127.0.0.1 secure.webconnect.net
 127.0.0.1 securedopen-bp.com
@@ -2883,6 +2888,7 @@
 127.0.0.1 servedbyopenx.com
 127.0.0.1 servethis.com
 127.0.0.1 services.hearstmags.com
+127.0.0.1 session-replay.browser-intake-datadoghq.com
 127.0.0.1 session.bugsnag.kindle.amazon.dev
 127.0.0.1 sessioncam.com
 127.0.0.1 sexcounter.com
@@ -3364,6 +3370,7 @@
 127.0.0.1 tynt.com
 127.0.0.1 typicalteeth.com
 127.0.0.1 tyroo.com
+127.0.0.1 uads.cc
 127.0.0.1 uarating.com
 127.0.0.1 ucfunnel.com
 127.0.0.1 udkcrj.com
