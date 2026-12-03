@@ -22,22 +22,20 @@ MainView {
     Settings {
         id: settings
         property string lastUpdate: "Never"
+        property bool blockAds: true
+        property bool blockFakeNews: false
+        property bool blockGambling: false
+        property bool blockAdult: false
+        property bool blockSocial: false
     }
 
     property var source: 'https://raw.githubusercontent.com/LiohMoeller/uAdBlockNG/master/host-files/hosts'
     property var updateFile: "https://raw.githubusercontent.com/LiohMoeller/uAdBlockNG/master/host-files/updated"
+    property var categorySource: 'https://raw.githubusercontent.com/LiohMoeller/uAdBlockNG/master/host-files/hosts-'
     property var target: '/etc/hosts'
     property var workDir: '/var/lib/misc/uAdBlockNG'
     property var blocklist: '/var/lib/misc/uAdBlockNG/hosts.blocklist'
     property var original: '/var/lib/misc/uAdBlockNG/hosts.without-adblock'
-    property var types: ["ad", "fakenews", "gambling", "porn", "social"]
-    property var prettyTypes: {
-      "ad": "Adware and Malware",
-      "fakenews": "Fakenews sites",
-      "gambling": "Gambling sites",
-      "porn": "Porn sites",
-      "social": "Social sites"
-    }
 
     property var cmdList: []
 
@@ -88,13 +86,37 @@ MainView {
         sudo("mount -o rw,remount /")
     }
 
+    // Append a downloaded category list to the generated hosts file. The command
+    // is passed directly to QProcess (not through a shell), so keep the Python
+    // expression as a single, whitespace-free argument.
+    function appendList(url, name){
+        var listFile = workDir + "/hosts-" + name;
+        sudo("wget -q " + url + " -O " + listFile);
+        sudo("python3 -c open('" + blocklist + "','a').write(open('" + listFile + "').read())");
+    }
+
     function block(){
         aIndicator.visible = true;
+        error.visible = false;
+        errorLog.visible = false;
         optional_mount()
         sudo("mkdir -p " + workDir);
-        sudo("wget " + source + " -O " + blocklist)
         if (!cmd.fileExists(original))
             sudo("cp " + target + " " + original)
+
+        // Start from the saved system hosts file on every rebuild. This keeps
+        // existing local entries and prevents old selections from lingering.
+        sudo("cp " + original + " " + blocklist)
+        if (settings.blockAds)
+            appendList(source, "ad");
+        if (settings.blockFakeNews)
+            appendList(categorySource + "fakenews", "fakenews");
+        if (settings.blockGambling)
+            appendList(categorySource + "gambling", "gambling");
+        if (settings.blockAdult)
+            appendList(categorySource + "porn", "porn");
+        if (settings.blockSocial)
+            appendList(categorySource + "social", "social");
 
         sudo("cp " + blocklist + " " + target)
         nextCmd()
@@ -145,11 +167,12 @@ MainView {
         Flickable {
             anchors.fill: parent
             visible: !aIndicator.visible
+            contentHeight: configuration.childrenRect.height
+            clip: true
 
             Column {
                 id: configuration
                 anchors.fill: parent
-
 
                 ListItem.SingleValue {
                     objectName: "WarningItem"
@@ -190,6 +213,57 @@ MainView {
                     }
                 }
 
+                ListItem.Standard {
+                    text: i18n.tr("Adware and Malware")
+                    control: Switch {
+                        checked: settings.blockAds
+                        onClicked: {
+                            settings.blockAds = checked;
+                            if (uBlockEnabled) block();
+                        }
+                    }
+                }
+                ListItem.Standard {
+                    text: i18n.tr("Fakenews sites")
+                    control: Switch {
+                        checked: settings.blockFakeNews
+                        onClicked: {
+                            settings.blockFakeNews = checked;
+                            if (uBlockEnabled) block();
+                        }
+                    }
+                }
+                ListItem.Standard {
+                    text: i18n.tr("Gambling sites")
+                    control: Switch {
+                        checked: settings.blockGambling
+                        onClicked: {
+                            settings.blockGambling = checked;
+                            if (uBlockEnabled) block();
+                        }
+                    }
+                }
+                ListItem.Standard {
+                    text: i18n.tr("Adult sites")
+                    control: Switch {
+                        checked: settings.blockAdult
+                        onClicked: {
+                            settings.blockAdult = checked;
+                            if (uBlockEnabled) block();
+                        }
+                    }
+                }
+                ListItem.Standard {
+                    text: i18n.tr("Social sites")
+                    control: Switch {
+                        checked: settings.blockSocial
+                        onClicked: {
+                            settings.blockSocial = checked;
+                            if (uBlockEnabled) block();
+                        }
+                    }
+                }
+
                 ListItem.SingleValue {
                     id: lastUpdated
                     enabled: uBlockEnabled
@@ -218,11 +292,9 @@ MainView {
                             }else
                                 value = i18n.tr("No update available")
                             noUpdate = true
-
                         })
                     }
                 }
-
 
                 Label {
                     text: i18n.tr("Error")
@@ -244,10 +316,8 @@ MainView {
                         top: error.bottom
                     }
                 }
-
             }
         }
-
 
         Cmd {
             id: cmd
@@ -284,7 +354,7 @@ MainView {
             Dialog {
                 id: newVersionDialog
                 title: i18n.tr("New version available")
-                text: i18n.tr("New adblock list available, Want to update?")
+                text: i18n.tr("New blocklist available. Update now?")
 
                 signal accepted()
                 signal rejected()
@@ -339,6 +409,6 @@ MainView {
                     }
                 }
             }
+        }
     }
-}
 }
