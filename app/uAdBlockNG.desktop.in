@@ -1,6 +1,6 @@
 [Desktop Entry]
-_Name=uAdBlockNG
-Comment=System wide adblocker for Ubuntu Touch
+_Name=uBlocker
+Comment=System wide website for Ubuntu Touch
 Exec=@EXEC@
 Icon=@ICON@
 Terminal=false

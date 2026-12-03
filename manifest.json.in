@@ -1,6 +1,6 @@
 {
     "name": "@APP_ID@",
-    "description": "System wide adblocker for Ubuntu Touch",
+    "description": "System wide website for Ubuntu Touch",
     "architecture": "@CLICK_ARCH@",
     "title": "@APP_NAME@",
     "hooks": {

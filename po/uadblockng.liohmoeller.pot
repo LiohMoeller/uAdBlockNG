@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-10-01 12:25+0000\n"
+"POT-Creation-Date: 2026-12-03 02:08+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -17,84 +17,86 @@ msgstr ""
 "Content-Type: text/plain; charset=CHARSET\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: ../app/Main.qml:129
-#: ../build/x86_64-linux-gnu/app/install/share/qml/uAdBlockNG/Main.qml:129
-#: ../build/x86_64-linux-gnu/app/po/uAdBlockNG.desktop.in.h:1
-#: /home/lioh/git/uAdBlockNG/build/aarch64-linux-gnu/app/po/uAdBlockNG.desktop.in.h:1
+#: ../app/Main.qml:154
 msgid "uAdBlockNG"
 msgstr ""
 
-#: ../app/Main.qml:173
-#: ../build/x86_64-linux-gnu/app/install/share/qml/uAdBlockNG/Main.qml:173
-msgid "Please note that this app will modify your readonly filesystem"
-msgstr ""
-
-#: ../app/Main.qml:179
-#: ../build/x86_64-linux-gnu/app/install/share/qml/uAdBlockNG/Main.qml:179
+#: ../app/Main.qml:198
 msgid "uAdBlockNG enabled"
 msgstr ""
 
-#: ../app/Main.qml:201
-#: ../build/x86_64-linux-gnu/app/install/share/qml/uAdBlockNG/Main.qml:201
+#: ../app/Main.qml:217
+msgid "Adware and Malware"
+msgstr ""
+
+#: ../app/Main.qml:227
+msgid "Fakenews sites"
+msgstr ""
+
+#: ../app/Main.qml:237
+msgid "Gambling sites"
+msgstr ""
+
+#: ../app/Main.qml:247
+msgid "Adult sites"
+msgstr ""
+
+#: ../app/Main.qml:257
+msgid "Social sites"
+msgstr ""
+
+#: ../app/Main.qml:271
 msgid "Last updated"
 msgstr ""
 
-#: ../app/Main.qml:208
-#: ../build/x86_64-linux-gnu/app/install/share/qml/uAdBlockNG/Main.qml:208
+#: ../app/Main.qml:278
 msgid "Check for update"
 msgstr ""
 
-#: ../app/Main.qml:221
-#: ../build/x86_64-linux-gnu/app/install/share/qml/uAdBlockNG/Main.qml:221
+#: ../app/Main.qml:291
 msgid "Updated"
 msgstr ""
 
-#: ../app/Main.qml:223
-#: ../build/x86_64-linux-gnu/app/install/share/qml/uAdBlockNG/Main.qml:223
+#: ../app/Main.qml:293
 msgid "No update available"
 msgstr ""
 
-#: ../app/Main.qml:232
-#: ../build/x86_64-linux-gnu/app/install/share/qml/uAdBlockNG/Main.qml:232
+#: ../app/Main.qml:300
 msgid "Error"
 msgstr ""
 
-#: ../app/Main.qml:290
-#: ../build/x86_64-linux-gnu/app/install/share/qml/uAdBlockNG/Main.qml:290
+#: ../app/Main.qml:356
 msgid "New version available"
 msgstr ""
 
-#: ../app/Main.qml:291
-#: ../build/x86_64-linux-gnu/app/install/share/qml/uAdBlockNG/Main.qml:291
-msgid "New adblock list available, Want to update?"
+#: ../app/Main.qml:357
+msgid "New blocklist available. Update now?"
 msgstr ""
 
-#: ../app/Main.qml:297
-#: ../build/x86_64-linux-gnu/app/install/share/qml/uAdBlockNG/Main.qml:297
+#: ../app/Main.qml:363
 msgid "Yes"
 msgstr ""
 
-#: ../app/Main.qml:305
-#: ../build/x86_64-linux-gnu/app/install/share/qml/uAdBlockNG/Main.qml:305
+#: ../app/Main.qml:371
 msgid "No"
 msgstr ""
 
-#: ../app/Main.qml:319
-#: ../build/x86_64-linux-gnu/app/install/share/qml/uAdBlockNG/Main.qml:319
+#: ../app/Main.qml:385
 msgid "Enter password"
 msgstr ""
 
-#: ../app/Main.qml:320
-#: ../build/x86_64-linux-gnu/app/install/share/qml/uAdBlockNG/Main.qml:320
+#: ../app/Main.qml:386
 msgid "Your password is required for this action:"
 msgstr ""
 
-#: ../app/Main.qml:330
-#: ../build/x86_64-linux-gnu/app/install/share/qml/uAdBlockNG/Main.qml:330
+#: ../app/Main.qml:396
 msgid "OK"
 msgstr ""
 
-#: ../app/Main.qml:338
-#: ../build/x86_64-linux-gnu/app/install/share/qml/uAdBlockNG/Main.qml:338
+#: ../app/Main.qml:404
 msgid "Cancel"
+msgstr ""
+
+#: /home/aap0/Asiakirjat/projektit/uBlocker/build/aarch64-linux-gnu/app/po/uAdBlockNG.desktop.in.h:1
+msgid "uBlocker"
 msgstr ""
