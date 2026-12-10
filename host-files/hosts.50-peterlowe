@@ -2,8 +2,8 @@
 #
 # For more information about this list, see: https://pgl.yoyo.org/adservers/
 # ----
-# last updated:           Sun, 06 Dec 2026 12:13:40 GMT
-# entries:                3579
+# last updated:           Thu, 10 Dec 2026 10:32:37 GMT
+# entries:                3581
 # format:                 hosts (hosts -- in hosts file format)
 # credits:                Peter Lowe - pgl@yoyo.org - https://pgl.yoyo.org/ - https://twitter.com/pgl
 # this URL:               https://pgl.yoyo.org/adservers/serverlist.php?showintro=1&mimetype=plaintext
@@ -1666,6 +1666,7 @@
 127.0.0.1 fastclick.com
 127.0.0.1 fastclick.com.edgesuite.net
 127.0.0.1 fastclick.net
+127.0.0.1 fastertrain.com
 127.0.0.1 fastly-insights.com
 127.0.0.1 faultycanvas.com
 127.0.0.1 fave.co
@@ -2084,6 +2085,7 @@
 127.0.0.1 liftdna.com
 127.0.0.1 ligatus.com
 127.0.0.1 ligatus.de
+127.0.0.1 lighteatery.com
 127.0.0.1 lightspeedcash.com
 127.0.0.1 lightstep.medium.systems
 127.0.0.1 lijit.com
