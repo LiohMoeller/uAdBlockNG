@@ -13,8 +13,13 @@ MainView {
     // objectName for functional testing purposes (autopilot-qt5)
     objectName: "mainView"
 
-    // Note! applicationName needs to match the "name" field of the click manifest
     applicationName: "uadblock.mariogrip"
+    // Use this fork's translation catalog while keeping the existing settings.
+    Binding {
+        target: i18n
+        property: "domain"
+        value: "uadblockng.liohmoeller"
+    }
 
     width: units.gu(100)
     height: units.gu(75)
@@ -115,9 +120,14 @@ MainView {
           return s;
       }
       if (!(new Date(UNIX_timestamp * 1000)).getTime() > 0)
-          return "Never"
+          return i18n.tr("Never")
       var a = new Date(UNIX_timestamp * 1000);
-      var months = [i18n.tr('Jan'), i18n.tr('Feb'), i18n.tr('Mar'), i18n.tr('Apr'), i18n.tr('May'), i18n.tr('Jun'), i18n.tr('Jul'), i18n.tr('Aug'), i18n.tr('Sep'), i18n.tr('Oct'), i18n.tr('Nov'), i18n.tr('Dec')];
+      var months = [
+          i18n.tr("Jan"), i18n.tr("Feb"), i18n.tr("Mar"),
+          i18n.tr("Apr"), i18n.tr("May"), i18n.tr("Jun"),
+          i18n.tr("Jul"), i18n.tr("Aug"), i18n.tr("Sep"),
+          i18n.tr("Oct"), i18n.tr("Nov"), i18n.tr("Dec")
+      ];
       var year = a.getFullYear();
       var month = months[a.getMonth()];
       var date = a.getDate();
