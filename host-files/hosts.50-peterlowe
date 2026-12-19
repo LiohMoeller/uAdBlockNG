@@ -2,8 +2,8 @@
 #
 # For more information about this list, see: https://pgl.yoyo.org/adservers/
 # ----
-# last updated:           Sun, 13 Dec 2026 21:29:06 GMT
-# entries:                3581
+# last updated:           Fri, 18 Dec 2026 18:55:06 GMT
+# entries:                3580
 # format:                 hosts (hosts -- in hosts file format)
 # credits:                Peter Lowe - pgl@yoyo.org - https://pgl.yoyo.org/ - https://twitter.com/pgl
 # this URL:               https://pgl.yoyo.org/adservers/serverlist.php?showintro=1&mimetype=plaintext
@@ -608,6 +608,7 @@
 127.0.0.1 ads1.virtual-nights.com
 127.0.0.1 ads10.speedbit.com
 127.0.0.1 ads180.com
+127.0.0.1 ads2-adnow.com
 127.0.0.1 ads2.contentabc.com
 127.0.0.1 ads2.femmefab.nl
 127.0.0.1 ads2.gamecity.net
@@ -701,6 +702,7 @@
 127.0.0.1 adservice.google.com
 127.0.0.1 adservice.google.com.mt
 127.0.0.1 adserving.unibet.com
+127.0.0.1 adservingfactory.com
 127.0.0.1 adservingfront.com
 127.0.0.1 adservrs.com
 127.0.0.1 adservrs.com.edgekey.net
@@ -865,7 +867,6 @@
 127.0.0.1 amazingcounters.com
 127.0.0.1 amazon-adsystem.com
 127.0.0.1 americash.com
-127.0.0.1 ampscamp.net
 127.0.0.1 amung.us
 127.0.0.1 analytics-fe.digital-cloud-prem.medallia.eu
 127.0.0.1 analytics-production.hapyak.com
@@ -900,7 +901,6 @@
 127.0.0.1 analytics.tiktok.com
 127.0.0.1 analytics.xelondigital.com
 127.0.0.1 analytics.yahoo.com
-127.0.0.1 analyticsapi.happypancake.net
 127.0.0.1 ancientact.com
 127.0.0.1 androiddownload.net
 127.0.0.1 aniview.com
@@ -1354,6 +1354,7 @@
 127.0.0.1 compactbanner.com
 127.0.0.1 comparereaction.com
 127.0.0.1 compilework.com
+127.0.0.1 comprabanner.it
 127.0.0.1 conditionchange.com
 127.0.0.1 conductrics.com
 127.0.0.1 confiant-integrations.net
@@ -1403,7 +1404,6 @@
 127.0.0.1 counter.yadro.ru
 127.0.0.1 counting.kmindex.ru
 127.0.0.1 coupling-media.de
-127.0.0.1 cowbelltime.com
 127.0.0.1 coxmt.com
 127.0.0.1 cozyhillside.com
 127.0.0.1 cpalead.com
@@ -1515,7 +1515,6 @@
 127.0.0.1 dogcollarfavourbluff.com
 127.0.0.1 domaining.in
 127.0.0.1 domdex.com
-127.0.0.1 doqpm.click
 127.0.0.1 dotmetrics.net
 127.0.0.1 dotomi.com
 127.0.0.1 doubleclick.com
@@ -1613,6 +1612,7 @@
 127.0.0.1 evencoating.com
 127.0.0.1 eventexistence.com
 127.0.0.1 events-eu.freshsuccess.com
+127.0.0.1 events-temp.artlist.io
 127.0.0.1 events-us.freshsuccess.com
 127.0.0.1 events.hotjar.io
 127.0.0.1 everestads.net
@@ -1900,7 +1900,6 @@
 127.0.0.1 iadnet.com
 127.0.0.1 ibillboard.com
 127.0.0.1 icptrack.com
-127.0.0.1 icywinter.com
 127.0.0.1 id5-sync.com
 127.0.0.1 idealadvertising.net
 127.0.0.1 idevaffiliate.com
@@ -1919,7 +1918,6 @@
 127.0.0.1 images-pw.secureserver.net
 127.0.0.1 img.prohardver.hu
 127.0.0.1 imgpromo.easyrencontre.com
-127.0.0.1 immensehoney.com
 127.0.0.1 imonomy.com
 127.0.0.1 imp.i312864.net
 127.0.0.1 impchkdsp.com
@@ -2368,6 +2366,7 @@
 127.0.0.1 newads.bangbros.com
 127.0.0.1 newnet.qsrch.com
 127.0.0.1 newnudecash.com
+127.0.0.1 news-bobeho.com
 127.0.0.1 news-cdn.site
 127.0.0.1 newsadsppush.com
 127.0.0.1 newsbotnet.com
@@ -2415,7 +2414,6 @@
 127.0.0.1 offerforge.com
 127.0.0.1 offermatica.com
 127.0.0.1 offers.gateway-lts450.com
-127.0.0.1 offers.ltsc-has.com
 127.0.0.1 offshoregeology.com
 127.0.0.1 ogads-pa.googleapis.com
 127.0.0.1 oglasi.posjetnica.com
@@ -2828,6 +2826,7 @@
 127.0.0.1 s.appreports.net
 127.0.0.1 s.click.aliexpress.com
 127.0.0.1 s.dmmew.com
+127.0.0.1 s.ocado.com
 127.0.0.1 s.onlinharshmadia.com
 127.0.0.1 s.uuidksinc.net
 127.0.0.1 s20dh7e9dh.com
@@ -2878,7 +2877,6 @@
 127.0.0.1 segment-cdn.producthunt.com
 127.0.0.1 selectivesummer.com
 127.0.0.1 semasio.net
-127.0.0.1 sendmepixel.com
 127.0.0.1 seraphichorizon.com
 127.0.0.1 serendipityecho.com
 127.0.0.1 serv0.com
@@ -2969,7 +2967,6 @@
 127.0.0.1 sombersea.com
 127.0.0.1 sombersquirrel.com
 127.0.0.1 sombersurprise.com
-127.0.0.1 somniture.stuff.co.nz
 127.0.0.1 somoaudience.com
 127.0.0.1 sonobi.com
 127.0.0.1 sourcepoint.vice.com
@@ -3277,6 +3274,7 @@
 127.0.0.1 trackedweb.net
 127.0.0.1 tracker.bannerflow.com
 127.0.0.1 tracker.cdnbye.com
+127.0.0.1 tracker.clawodoo.com
 127.0.0.1 tracker.colatv88xb.cc
 127.0.0.1 tracker.icerocket.com
 127.0.0.1 tracker.metricool.com
@@ -3370,6 +3368,7 @@
 127.0.0.1 tumbleicicle.com
 127.0.0.1 turboadv.com
 127.0.0.1 turn.com
+127.0.0.1 tvscipixel.com
 127.0.0.1 twelvedawn.com
 127.0.0.1 twisty.net
 127.0.0.1 twittad.com
